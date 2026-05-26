@@ -4,7 +4,7 @@ C4Context
 
     Person(trader, "Trader", "Platform trader")
     Person(merchant, "Merchant", "Platform merchant")
-    Person(teamlead, "Teamlead", "Platform teamlead)
+    Person(teamlead, "Teamlead", "Platform teamlead")
     Person(admin, "Admin", "Platform admin")
 
     System(platform, "PSP Platfotm", "Traffic routing platform")
